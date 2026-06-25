@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureMask AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+
+    <div class="container">
+
+        <h1>SecureMask AI</h1>
+
+        <p class="subtitle">
+            Protect sensitive information using AI-powered detection and masking.
+            Supports PDF, DOCX and Images.
+        </p>
+
+        <div class="drop-zone" id="dropZone">
+
+            <input type="file" id="fileInput">
+
+            <p class="drop-text">
+                Drag & Drop File Here
+            </p>
+
+            <p class="small-text">
+                or click to browse
+            </p>
+
+        </div>
+
+        <div id="fileInfo"></div>
+
+        <button onclick="uploadFile()">
+            Mask Document
+        </button>
+
+        <div id="status"></div>
+
+        <a id="downloadLink">
+            Download Secure Document
+        </a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
